@@ -1,0 +1,10 @@
+# Ignore dataset and submission files
+train.csv/
+test.csv/
+sample_submission.csv
+submission.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
